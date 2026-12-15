@@ -11,6 +11,7 @@ import { WhyChooseUs } from './components/WhyChooseUs';
 import { TestimonialsBand } from './components/TestimonialsBand';
 import { AwardsSection } from './components/AwardsSection';
 import { PatientsFeedback } from './components/PatientsFeedback';
+import { CollaboratorsSection } from './components/CollaboratorsSection';
 import { VisitorsCountBand } from './components/VisitorsCountBand';
 import { EducationResearchSection } from './components/EducationResearchSection';
 import { Footer } from './components/Footer';
@@ -30,6 +31,7 @@ function HomePage() {
       <TestimonialsBand />
       <AwardsSection />
       <PatientsFeedback />
+      <CollaboratorsSection />
       <VisitorsCountBand />
       <EducationResearchSection />
     </>
