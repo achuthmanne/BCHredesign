@@ -17,6 +17,11 @@
     background-color: #FFFFFF;
     color: #0F172A;
   }
+
+  :focus-visible {
+    outline: 2px solid #9B56B7;
+    outline-offset: 2px;
+  }
 }
 
 .font-sharp-num {
@@ -51,9 +56,4 @@
   .animate-donor-marquee {
     animation: none;
   }
-}
-
-:focus-visible {
-  outline: 2px solid #9B56B7;
-  outline-offset: 2px;
 }
