@@ -1,0 +1,72 @@
+import { useEffect, useState } from 'react';
+import { Route, Routes, useLocation } from 'react-router-dom';
+import { Navbar } from './components/Navbar';
+import { HeroCarousel } from './components/HeroCarousel';
+import { FreeCareNotice } from './components/FreeCareNotice';
+import { FoundersTribute } from './components/FoundersTribute';
+import { DonorMarquee } from './components/DonorMarquee';
+import { NewsEventsSection } from './components/NewsEventsSection';
+import { OncologyPillars } from './components/OncologyPillars';
+import { WhyChooseUs } from './components/WhyChooseUs';
+import { TestimonialsBand } from './components/TestimonialsBand';
+import { AwardsSection } from './components/AwardsSection';
+import { PatientsFeedback } from './components/PatientsFeedback';
+import { VisitorsCountBand } from './components/VisitorsCountBand';
+import { EducationResearchSection } from './components/EducationResearchSection';
+import { Footer } from './components/Footer';
+import { SearchOverlay } from './components/SearchOverlay';
+import { DonatePage } from './pages/DonatePage';
+
+function HomePage() {
+  return (
+    <>
+      <HeroCarousel />
+      <FreeCareNotice />
+      <FoundersTribute />
+      <DonorMarquee />
+      <NewsEventsSection />
+      <OncologyPillars />
+      <WhyChooseUs />
+      <TestimonialsBand />
+      <AwardsSection />
+      <PatientsFeedback />
+      <VisitorsCountBand />
+      <EducationResearchSection />
+    </>
+  );
+}
+
+export default function App() {
+  const [searchOpen, setSearchOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+      <Navbar onOpenSearch={() => setSearchOpen(true)} />
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/donate" element={<DonatePage />} />
+          <Route path="*" element={<HomePage />} />
+        </Routes>
+      </main>
+      <Footer />
+      <SearchOverlay open={searchOpen} onClose={() => setSearchOpen(false)} />
+    </div>
+  );
+}

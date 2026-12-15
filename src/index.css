@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sharp-num: "Barlow", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+
+  --color-brand-purple: #9B56B7;
+  --color-brand-purple-dark: #8342A0;
+  --color-brand-purple-soft: #F7EFFB;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #0F172A;
+  }
+}
+
+.font-sharp-num {
+  font-family: var(--font-sharp-num);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+@keyframes donor-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-donor-marquee {
+  display: flex;
+  width: max-content;
+  animation: donor-marquee 55s linear infinite;
+}
+
+.animate-donor-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-donor-marquee {
+    animation: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #9B56B7;
+  outline-offset: 2px;
+}
