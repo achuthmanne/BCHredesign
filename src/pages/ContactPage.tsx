@@ -111,19 +111,10 @@ export function ContactPage() {
 
             {/* Right: Google Map Embed */}
             <div className="lg:col-span-7 flex flex-col rounded-none border border-slate-200 bg-white overflow-hidden">
-              <div className="flex items-center justify-between gap-4 border-b border-slate-200 px-5 py-3.5 bg-white">
+              <div className="border-b border-slate-200 px-5 py-3.5 bg-white">
                 <div className="text-sm font-semibold text-slate-900">
                   Location Map &mdash; Road No 10, Banjara Hills, Hyderabad
                 </div>
-                <a
-                  href={GOOGLE_MAPS_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9B56B7] hover:underline shrink-0"
-                >
-                  Directions
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
               </div>
               <div className="relative w-full flex-1 min-h-[380px] sm:min-h-[460px] bg-slate-50">
                 <iframe
