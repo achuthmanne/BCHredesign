@@ -19,6 +19,11 @@ import { SearchOverlay } from './components/SearchOverlay';
 import { DonatePage } from './pages/DonatePage';
 import { AboutPage } from './pages/AboutPage';
 import { DepartmentsPage } from './pages/DepartmentsPage';
+import { DoctorsPage } from './pages/DoctorsPage';
+import { BookAppointmentPage } from './pages/BookAppointmentPage';
+import { AddlifePage } from './pages/AddlifePage';
+import { PatientCarePage } from './pages/PatientCarePage';
+import { AcademicsPage } from './pages/AcademicsPage';
 
 function HomePage() {
   return (
@@ -66,7 +71,12 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/addlife" element={<AddlifePage />} />
           <Route path="/departments" element={<DepartmentsPage />} />
+          <Route path="/doctors" element={<DoctorsPage />} />
+          <Route path="/book-appointment" element={<BookAppointmentPage />} />
+          <Route path="/patient-care" element={<PatientCarePage />} />
+          <Route path="/academics" element={<AcademicsPage />} />
           <Route path="/donate" element={<DonatePage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>

@@ -30,7 +30,7 @@ export function FreeCareNotice() {
               </svg>
             </div>
 
-            <h2 className="font-editorial text-xl sm:text-[28px] font-medium tracking-normal text-[#9B56B7] leading-snug">
+            <h2 className="font-editorial italic text-2xl sm:text-[34px] font-semibold tracking-tight text-[#9B56B7] leading-snug">
               We have the facility to treat poor cancer patients free of cost.
             </h2>
 
