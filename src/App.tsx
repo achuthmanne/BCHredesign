@@ -17,6 +17,8 @@ import { EducationResearchSection } from './components/EducationResearchSection'
 import { Footer } from './components/Footer';
 import { SearchOverlay } from './components/SearchOverlay';
 import { DonatePage } from './pages/DonatePage';
+import { AboutPage } from './pages/AboutPage';
+import { DepartmentsPage } from './pages/DepartmentsPage';
 
 function HomePage() {
   return (
@@ -63,6 +65,8 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/departments" element={<DepartmentsPage />} />
           <Route path="/donate" element={<DonatePage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
