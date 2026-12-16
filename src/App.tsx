@@ -24,6 +24,7 @@ import { BookAppointmentPage } from './pages/BookAppointmentPage';
 import { AddlifePage } from './pages/AddlifePage';
 import { PatientCarePage } from './pages/PatientCarePage';
 import { AcademicsPage } from './pages/AcademicsPage';
+import { ContactPage } from './pages/ContactPage';
 
 function HomePage() {
   return (
@@ -78,6 +79,7 @@ export default function App() {
           <Route path="/patient-care" element={<PatientCarePage />} />
           <Route path="/academics" element={<AcademicsPage />} />
           <Route path="/donate" element={<DonatePage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>

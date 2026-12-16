@@ -1563,10 +1563,7 @@ export function PatientCarePage() {
       <section className="w-full bg-white pt-6 pb-14 sm:pt-8 sm:pb-20" aria-label="Patient Care">
         <div className="w-full px-4 sm:px-8 lg:px-12 space-y-6">
           {/* Header */}
-          <div className="border-b border-slate-200 pb-4 space-y-1">
-            <div className="text-xs font-semibold uppercase tracking-wider text-[#9B56B7]">
-              Patient Care
-            </div>
+          <div className="border-b border-slate-200 pb-4">
             <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900">
               {activeTab.label}
             </h1>
