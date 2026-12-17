@@ -25,7 +25,6 @@ const NAV_ITEMS: NavItem[] = [
       { label: 'About Us & Heritage', to: '/about', desc: 'Trust legacy, leadership & accreditations' },
       { label: 'Addlife', to: '/addlife', desc: 'Holistic wellness, Ayurveda & Naturopathy' },
       { label: 'Gallery', to: '/gallery', desc: 'Hospital campus, events & milestones' },
-      { label: 'Virtual Tour', to: '/virtual-tour', desc: 'Interactive walkthrough of facilities' },
       { label: 'Careers', to: '/careers', desc: 'Clinical, nursing & research openings' },
       { label: 'How You Can Help', to: '/donate', desc: 'Support patient care & philanthropy' },
     ],

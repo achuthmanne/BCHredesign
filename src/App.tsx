@@ -25,6 +25,10 @@ import { AddlifePage } from './pages/AddlifePage';
 import { PatientCarePage } from './pages/PatientCarePage';
 import { AcademicsPage } from './pages/AcademicsPage';
 import { ContactPage } from './pages/ContactPage';
+import { GalleryPage } from './pages/GalleryPage';
+import { CareersPage } from './pages/CareersPage';
+import { InternationalPatientsPage } from './pages/InternationalPatientsPage';
+import { CancerRiskAssessmentPage } from './pages/CancerRiskAssessmentPage';
 
 function HomePage() {
   return (
@@ -80,6 +84,10 @@ export default function App() {
           <Route path="/academics" element={<AcademicsPage />} />
           <Route path="/donate" element={<DonatePage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/careers" element={<CareersPage />} />
+          <Route path="/international-patients" element={<InternationalPatientsPage />} />
+          <Route path="/cancer-risk-assessment" element={<CancerRiskAssessmentPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>
